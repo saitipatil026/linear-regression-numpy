@@ -41,7 +41,7 @@ def gradient_descent(X, y, w_in, b_in, cost_function, gradient_function, alpha, 
         dj_db,dj_dw = gradient_function(X, y, w, b)
         w = w - alpha * dj_dw
         b = b - alpha * dj_db
-        
+
         if i<100000:
             J_history.append( cost_function(X, y, w, b))
     return w, b, J_history
